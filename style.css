@@ -1,0 +1,1126 @@
+/* -------------------------
+   GLOBAL RESET & BASE STYLE
+-------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #fff;
+    color: #222;
+}
+
+/* -------------------------
+   NAVBAR
+-------------------------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: #333;
+}
+
+.navbar .logo {
+    max-height: 50px;
+    width: auto;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* -------------------------
+   HERO SECTION
+-------------------------- */
+.info {
+    text-align: center;
+    padding: 60px 5%;
+    background: #f5f5f5;
+}
+
+.info h1 span,
+.info h3 span {
+    color: #ff6600;
+}
+
+.hire-me-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #ff6600;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* -------------------------
+   PROFILE IMAGE
+-------------------------- */
+.image {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.image img {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+}
+
+/* -------------------------
+   SOCIAL ICONS
+-------------------------- */
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 28px;
+    margin: 20px 0;
+}
+
+.icons a {
+    color: #333;
+}
+
+/* -------------------------
+   ABOUT SECTION
+-------------------------- */
+.about {
+    padding: 40px 5%;
+    text-align: center;
+}
+
+/* -------------------------
+   SKILLS SECTION
+-------------------------- */
+.skills {
+    padding: 60px 10%;
+    text-align: left;
+    background: #f8f9fa;
+}
+
+.skills h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+.skills-category {
+    margin-bottom: 30px;
+}
+
+.skills-category h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #007BFF;
+}
+
+.skills-category ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.skills-category ul li {
+    font-size: 17px;
+    padding: 6px 0;
+    border-left: 3px solid #007BFF;
+    padding-left: 10px;
+    margin-bottom: 5px;
+    background: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+/* -------------------------
+   MY WORK SECTION
+-------------------------- */
+.my-work {
+    padding: 50px 20px;
+    text-align: left;
+}
+
+.work-intro {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.work-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: flex-start;
+}
+
+.work-item {
+    width: 280px;
+    text-align: left;
+}
+
+.work-item img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* -------------------------
+   CONTACT SECTION
+-------------------------- */
+.contact-me {
+    padding: 50px 20px;
+    text-align: left;
+    background: #f5f5f5;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 380px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background: #007BFF;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.success-msg {
+    display: none;
+    color: green;
+    margin-top: 10px;
+}
+
+/* -------------------------
+   RESPONSIVE SETTINGS
+-------------------------- */
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+        background: #444;
+        padding: 10px;
+    }
+
+    .info h1 { font-size: 24px; }
+    .info h3 { font-size: 16px; }
+
+    .contact-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .work-gallery {
+        flex-direction: column;
+    }
+
+    .work-item {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .info {
+        padding: 30px 5%;
+    }
+
+    .info h1 {
+        font-size: 20px;
+    }
+
+    .hire-me-button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .icons {
+        font-size: 22px;
+    }
+}
+/* EXPERIENCE SECTION */
+.experience {
+    padding: 60px 20px;
+    background: #ffffff;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Section Title */
+.experience h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #222;
+}
+
+/* Experience Cards */
+.experience-card {
+    background: #f9f9f9;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-left: 5px solid #007bff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.experience-card h3 {
+    margin-bottom: 5px;
+    color: #333;
+    font-size: 22px;
+}
+
+/* Tablet responsiveness */
+@media (max-width: 992px) {
+    .experience {
+        padding: 50px 15px;
+    }
+
+    .experience h2 {
+        font-size: 28px;
+    }
+
+    .experience-card {
+        padding: 22px;
+    }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .experience {
+        padding: 40px 12px;
+    }
+
+    .experience h2 {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    .experience-card {
+        padding: 18px;
+        border-left-width: 4px;
+    }
+
+    .experience-card h3 {
+        font-size: 18px;
+    }
+}
+
+
+.company {
+    display: block;
+    font-weight: bold;
+    color: #555;
+}
+
+.date {
+    display: block;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.experience-card ul {
+    padding-left: 20px;
+}
+
+.experience-card ul li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.achievement {
+    margin-top: 15px;
+    padding: 10px;
+    background: #e8f2ff;
+    border-left: 4px solid #007bff;
+    font-size: 14px;
+}
+.cv {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.cv-btn {
+    display: inline-block;
+    margin: 20px 0;
+    padding: 12px 25px;
+    background: #28a745;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.cv-btn:hover {
+    background: #218838;
+}
+
+.cv-upload {
+    margin-top: 30px;
+}
+
+.cv-upload input {
+    margin: 10px 0;
+}
+
+.cv-upload button {
+    padding: 8px 15px;
+    background: #007bff;
+    border: none;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+}
+/* CONTACT SECTION */
+.contact-info {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* CARD */
+.contact-card {
+    background: var(--card);
+    padding: 30px 20px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-6px);
+}
+
+.contact-card i {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+.contact-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 18px;
+    border-radius: 30px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.contact-btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* PHONE */
+.phone i { color: #28a745; }
+.phone-btn {
+    background: linear-gradient(135deg, #28a745, #5cd65c);
+}
+
+/* EMAIL */
+.email i { color: #007bff; }
+.email-btn {
+    background: linear-gradient(135deg, #007bff, #3399ff);
+}
+
+/* LOCATION */
+.location i { color: #dc3545; }
+.location-btn {
+    background: linear-gradient(135deg, #dc3545, #ff6b6b);
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .contact-btn {
+        font-size: 14px;
+        padding: 9px 16px;
+    }
+}
+/* TESTIMONIALS */
+.testimonials {
+    padding: 60px 20px;
+    background: #f9f9f9;
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.section-intro {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.testimonial-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.testimonial-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+}
+
+.testimonial-text {
+    font-style: italic;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.testimonial-card h4 {
+    margin: 5px 0;
+    color: #111;
+}
+
+.testimonial-card span {
+    font-size: 0.9rem;
+    color: #777;
+}
+/* TESTIMONIALS */
+.testimonials {
+    padding: 60px 20px;
+    background: var(--bg);
+    color: var(--text);
+    text-align: center;
+}
+
+:root {
+    --bg: #f9f9f9;
+    --card: #ffffff;
+    --text: #111;
+    --accent: #007bff;
+}
+
+body.dark {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #f1f5f9;
+}
+
+.section-intro {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.testimonial-slider {
+    max-width: 600px;
+    margin: auto;
+    position: relative;
+}
+
+.testimonial-card {
+    display: none;
+    background: var(--card);
+    padding: 30px 25px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    animation: fadeIn 0.6s ease;
+}
+
+.testimonial-card.active {
+    display: block;
+}
+
+/* ICON AVATAR */
+.testimonial-icon {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 2.2rem;
+    animation: pulse 2s infinite;
+}
+
+/* TEXT */
+.testimonial-text {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* STARS */
+.stars {
+    color: gold;
+    margin-bottom: 10px;
+}
+
+.stars i {
+    margin: 0 2px;
+}
+
+/* NAME */
+.testimonial-card h4 {
+    margin: 5px 0;
+}
+
+.testimonial-card span {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* CONTROLS */
+.slider-controls {
+    margin-top: 20px;
+}
+
+.slider-controls button {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    margin: 0 5px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.slider-controls button:hover {
+    opacity: 0.85;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(0,123,255,0.6); }
+    70% { box-shadow: 0 0 0 15px rgba(0,123,255,0); }
+    100% { box-shadow: 0 0 0 0 rgba(0,123,255,0); }
+}
+/* USER AVATAR */
+.testimonial-avatar {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* REAL IMAGE */
+.testimonial-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* FALLBACK ICON */
+.avatar-fallback {
+    display: none;
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    font-size: 2.2rem;
+    align-items: center;
+    justify-content: center;
+}
+/* CERTIFICATIONS */
+.certifications {
+    padding: 80px 20px;
+    background: #f9fafb;
+    text-align: center;
+}
+
+.certifications h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.section-intro {
+    color: #6b7280;
+    margin-bottom: 40px;
+}
+
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.cert-card {
+    background: #ffffff;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cert-card i {
+    font-size: 40px;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.cert-card h3 {
+    margin-bottom: 10px;
+}
+
+.cert-card p {
+    font-size: 0.95rem;
+    color: #4b5563;
+    margin-bottom: 20px;
+}
+
+/* DOWNLOAD BUTTON */
+.cert-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #2563eb;
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.cert-btn i {
+    margin-right: 6px;
+}
+
+.cert-btn:hover {
+    background: #1e40af;
+    transform: scale(1.05);
+}
+
+.cert-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 35px rgba(0,0,0,0.15);
+}
+
+/* DARK MODE */
+body.dark .certifications {
+    background: #111827;
+}
+
+body.dark .cert-card {
+    background: #1f2933;
+}
+
+body.dark .cert-card p,
+body.dark .section-intro {
+    color: #d1d5db;
+}
+
+body.dark .cert-card h3 {
+    color: #ffffff;
+}
+/* CV Download Button */
+.cv-section a {
+  display: inline-block;
+  font-size: 1.1rem;
+  padding: 12px 24px;
+  background-color: #16a34a;
+  color: #fff;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.2s;
+}
+.cv-section a:hover {
+  background-color: #15803d;
+  transform: translateY(-2px);
+}
+
+/* Carousel Slide */
+#cert-carousel > div {
+  min-width: 100%;
+  flex-shrink: 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  border-radius: 12px;
+  padding: 20px;
+  background: white;
+}
+#cert-carousel > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Dots */
+#cert-nav button {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: gray;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+#cert-nav button.active {
+  background-color: #2563eb;
+}
+
+/* Download Button inside carousel */
+#cert-carousel a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #16a34a;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.2s;
+}
+#cert-carousel a:hover {
+  background-color: #15803d;
+  transform: translateY(-2px);
+}
+
+/* Dark Mode */
+body.dark #cert-carousel > div,
+body.dark .cv-section a {
+  background-color: #2d3748;
+  color: #f9fafb;
+}
+
+body.dark #cert-carousel a {
+  background-color: #16a34a;
+  color: white;
+}
+.cv-preview iframe {
+  border: none;
+}
+
+/* Improve touch on phones */
+@media (max-width: 640px) {
+  .cv-preview iframe {
+    height: 450px;
+  }
+}
+
+.contact-btn {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+.cv-section{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.cv-actions{
+    margin-top:20px;
+}
+
+.cv-btn{
+    display:inline-block;
+    margin:10px;
+    padding:12px 28px;
+    background:#ff7200;
+    color:#fff;
+    text-decoration:none;
+    border-radius:6px;
+    border:none;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.cv-btn:hover{
+    background:#e35f00;
+}
+
+.cv-btn.contact{
+    background:#0077b5;
+}
+
+/* MODAL */
+.cv-modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.85);
+    z-index:1000;
+}
+
+.cv-modal iframe{
+    width:80%;
+    height:85%;
+    display:block;
+    margin:60px auto;
+    background:#fff;
+}
+
+.close{
+    position:absolute;
+    top:15px;
+    right:30px;
+    font-size:40px;
+    color:#fff;
+    cursor:pointer;
+}
+.contact-profile{
+    text-align:center;
+    margin-top:50px;
+}
+
+.contact-profile img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #ff7200;
+    box-shadow:0 4px 15px rgba(0,0,0,0.3);
+    margin-bottom:15px;
+}
+/* EXPERIENCE SECTION */
+.experience-section {
+    padding: 60px 20px;
+    background: #f8f9fa;
+    text-align: center;
+}
+
+/* Banner & Profile Image */
+.experience-banner {
+    position: relative;
+    margin-bottom: 50px;
+    background: linear-gradient(135deg, #007BFF, #00c6ff);
+    padding: 60px 20px 100px 20px;
+    border-radius: 20px;
+    color: #fff;
+}
+
+.experience-banner h2 {
+    margin-top: 20px;
+    font-size: 2.5rem;
+}
+
+.experience-profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) translateY(50%);
+    top: 100px;
+    transition: transform 0.3s ease;
+}
+
+.experience-profile-img:hover {
+    transform: translateX(-50%) translateY(50%) scale(1.05);
+}
+
+/* Experience Cards */
+.experience-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 100px; /* Push cards below profile image */
+}
+
+.experience-card {
+    background: #fff;
+    padding: 25px 20px;
+    border-radius: 15px;
+    width: 300px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.experience-card h3 {
+    margin-bottom: 5px;
+    color: #007BFF;
+}
+
+.company {
+    font-weight: bold;
+    display: block;
+    color: #555;
+}
+
+.date {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.experience-card ul {
+    padding-left: 20px;
+}
+
+.experience-card ul li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .experience-profile-img {
+        width: 130px;
+        height: 130px;
+        top: 80px;
+    }
+    .experience-banner h2 {
+        font-size: 2rem;
+    }
+    .experience-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 480px) {
+    .experience-profile-img {
+        width: 110px;
+        height: 110px;
+        top: 70px;
+    }
+    .experience-banner h2 {
+        font-size: 1.6rem;
+    }
+    .experience-card {
+        width: 100%;
+    }
+}
+/* FOOTER STYLING */
+.footer {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    padding: 40px 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.footer-info h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: #fff;
+}
+
+.footer-info p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.footer-social {
+    margin-top: 15px;
+}
+
+.footer-social a {
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 18px;
+    color: #f0f0f0;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    color: #007bff; /* Hover color */
+    transform: translateY(-3px);
+}
+
+.footer-copy {
+    margin-top: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: #bbb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align
+

@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Added for responsiveness -->
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    
+</head>
+<script>
+function openCV(){
+    document.getElementById("cvModal").style.display="block";
+}
+function closeCV(){
+    document.getElementById("cvModal").style.display="none";
+}
+</script>
+
+
+
+<body>
+    <div class="main">
+        <!-- Navigation Bar -->
+        <div class="navbar">
+            <button id="darkToggle" class="dark-toggle">🌙</button>
+
+            <img src="pic/logo.png" class="logo">
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#skills">SKILLS</a></li>
+                <li><a href="#my-work">MY WORK</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="info" id="home">
+            <h3>Hi, I'M <span>JOB VAATI</span>.</h3>
+            <div class="hero-content">
+                <marquee behavior="scroll" direction="left" scrollamount="12">
+                    <h1><span>W</span>EB <span>D</span>ESIGNER</h1>
+                </marquee>
+                <h3>Web designer and developer from Machakos, Kenya.<br>
+                    I create websites to help businesses grow online.</h3>
+                <a href="#hire-options" class="hire-me-button">Hire Me</a>
+            </div>
+        </div>
+            
+        <!-- Profile Image -->
+        <div class="image">
+            <img src="pic/boy.png" class="boy">
+        </div>
+
+        <!-- Social Media Icons -->
+        <div class="icons">
+            <a href="https://www.facebook.com/job.vaati" target="_blank"><ion-icon name="logo-facebook"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+            <a href="https://wa.me/254114532992" target="_blank"><ion-icon name="logo-whatsapp"></ion-icon></a>
+        </div>
+        <!-- CV SECTION -->
+<section class="cv-section" id="cv">
+    <h2>My Curriculum Vitae</h2>
+    <p>View or download my professional CV.</p>
+
+    <div class="cv-actions">
+
+        <!-- Preview Button -->
+        <button class="cv-btn" onclick="openCV()">Preview CV</button>
+
+        <!-- Download Button -->
+        <a href="cv/job_vaati_cv.pdf" download="Job_Vaati_CV.pdf" class="cv-btn">
+            Download CV
+        </a>
+
+        
+</section>
+
+<!-- CV MODAL -->
+<div id="cvModal" class="cv-modal">
+    <span class="close" onclick="closeCV()">×</span>
+    <iframe src="cv/job_vaati_cv.pdf" frameborder="0"></iframe>
+</div>
+
+
+
+        <!-- ABOUT Section -->
+<div class="about" id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm <strong>Job Vaati</strong>, a dedicated <strong>Web Developer</strong> and 
+       <strong>IT Specialist</strong> based in Machakos, Kenya. I design and build modern, 
+       responsive, and user-friendly websites that help individuals, brands, and businesses 
+       achieve a stronger digital presence.</p>
+
+    <p>I have hands-on experience with HTML, CSS, JavaScript, PHP, and frameworks such as 
+       Bootstrap. I enjoy transforming ideas into functional, secure, and visually appealing 
+       digital solutions. I’m also skilled in system development, database management, 
+       troubleshooting, and general IT support.</p>
+
+    <p>Beyond development, I’m passionate about learning new technologies, improving system 
+       performance, and staying updated with trends in web development and IT. Whether it’s 
+       building a website, designing a system, or solving a technical problem, I always aim 
+       to deliver clean, efficient, and reliable solutions.</p>
+</div>
+
+       <!-- SKILLS Section -->
+<section class="skills" id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills-category">
+        <h3>Programming Languages</h3>
+        <ul>
+            <li>HTML5 / CSS3</li>
+            <li>JavaScript </li>
+            <li>PHP</li>
+            <li>Object Oriented pogramming</li>
+            <li>Sructured programming</li>
+            <li>Visual Basic programing</li>
+            <li>Java</li>
+        </ul>
+    </div>
+
+    <div class="skills-category">
+        <h3>Web Development</h3>
+        <ul>
+            <li>Responsive Web Design</li>
+            <li>Frontend Development</li>
+            <li>Backend Development</li>
+            <li>REST API Integration</li>
+            <li>UI/UX Design Basics</li>
+        </ul>
+    </div>
+
+    <div class="skills-category">
+        <h3>Database & Storage</h3>
+        <ul>
+            <li>MySQL</li>
+            <li>SQL Server</li>
+            <li>SQLite</li>
+            <li>Database Design</li>
+        </ul>
+    </div>
+
+    <div class="skills-category">
+        <h3>Networking & IT Support</h3>
+        <ul>
+            <li>Networking Fundamentals</li>
+            <li>LAN/WAN Setup & Maintenance</li>
+            <li>Troubleshooting Hardware & Software</li>
+            <li>Cybersecurity Basics</li>
+            <li>System Administration</li>
+        </ul>
+    </div>
+
+    <div class="skills-category">
+        <h3>Tools & Technologies</h3>
+        <ul>
+            <li>Git & Version Control</li>
+            <li>VS Code / Visual Studio</li>
+            <li>Linux / Windows Admin</li>
+            <li>XAMPP / WAMP</li>
+            <li>Photoshop / Canva</li>
+        </ul>
+    </div>
+    
+
+    <div class="skills-category">
+        <h3>Soft Skills</h3>
+        <ul>
+            <li>Problem Solving</li>
+            <li>Critical Thinking</li>
+            <li>Team Collaboration</li>
+            <li>Time Management</li>
+            <li>Communication</li>
+        </ul>
+    </div>
+</section> 
+<!-- PROFESSIONAL EXPERIENCE SECTION -->
+ 
+<section class="experience" id="experience">
+    <!-- PROFESSIONAL EXPERIENCE SECTION -->
+<section class="experience-section" id="experience">
+
+    <!-- Banner + Profile Image -->
+    <div class="experience-banner">
+        <img src="images/job_vaati.jpg" alt="Job Vaati Profile Photo" class="experience-profile-img">
+        <h2>Professional Experience</h2>
+    </div>
+ 
+    <h2>Professional Experience</h2>
+
+    <!-- Experience 1 -->
+    <div class="experience-card">
+        <h3>Trainer – Computer Applications & Programming</h3>
+        <span class="company">Kenya Institute of Social Sciences (KISS)</span>
+        <span class="date">April 2025 – January 2026</span>
+
+        <ul>
+            <li>Delivered structured lectures and hands-on training in Microsoft Office Applications, AutoCAD, QuickBooks, Structured Programming, Internet Applications, and Databases.</li>
+            <li>Prepared lesson plans, training materials, and practical lab exercises aligned with approved curricula.</li>
+            <li>Guided students in ICT laboratories to develop practical skills in data entry, documentation, digital presentations, and system usage.</li>
+            <li>Assessed learners through assignments, projects, and practical examinations.</li>
+            <li>Provided individualized learner support to enhance understanding and application of ICT concepts.</li>
+            <li>Promoted digital literacy, ICT ethics, and secure use of technology.</li>
+        </ul>
+
+        <p class="achievement">
+            <strong>Key Achievement:</strong> Commended by institute management for professionalism, reliability, and effective training delivery.
+        </p>
+    </div>
+
+    <!-- Experience 2 -->
+    <div class="experience-card">
+        <h3>ICT Intern – All Departments</h3>
+        <span class="company">Machakos Institute of Technology (MIT)</span>
+        <span class="date">September 2024 – December 2024</span>
+
+        <ul>
+            <li>Diagnosed, repaired, and maintained ICT hardware and peripherals.</li>
+            <li>Installed, configured, and updated operating systems and application software.</li>
+            <li>Implemented data backup procedures and basic security protocols.</li>
+            <li>Trained staff on proper use of ICT equipment and departmental software.</li>
+            <li>Served as a trainer for Computer Application I and Computer Packages.</li>
+        </ul>
+
+        <p class="achievement">
+            <strong>Key Achievement:</strong> Recognized by departmental heads as the most reliable ICT intern.
+        </p>
+    </div>
+
+    <!-- Experience 3 -->
+    <div class="experience-card">
+        <h3>ICT Attaché</h3>
+        <span class="company">Decentralization Unit – Infotronics Ltd, Nairobi</span>
+        <span class="date">September 2022 – December 2022</span>
+
+        <ul>
+            <li>Conducted communication, data collection, equipment inspection, and ICT training.</li>
+            <li>Provided user support, equipment repairs, installation, troubleshooting, and problem-solving.</li>
+            <li>Performed hardware and software maintenance with focus on privacy and security.</li>
+            <li>Managed social media, online marketing, and graphic design activities.</li>
+            <li>Marketed IT hardware and software products including laptops and systems.</li>
+            <li>Set up workstations with computers and necessary peripheral devices.</li>
+            <li>Maintained records/logs of repairs, fixes, and maintenance schedules.</li>
+            <li>Installed and configured software according to specifications.</li>
+        </ul>
+    </div>
+</section>
+
+      <!-- MY WORK Section -->
+<div class="my-work" id="my-work">
+    <h2>My Work</h2>
+    <p class="work-intro">
+        Here are some IT projects I have worked on — including web design, system development, and other technical solutions.
+    </p>
+    
+    <div class="work-gallery">
+         <!-- Example Project 1 -->
+        <div class="work-item">
+            <img src="pic/project1.png" alt="wifi login website">
+            <h3>wifi login website</h3>
+            <p>A responsive wifi login websiteu sing HTML, CSS, and JavaScript.</p>
+            <a href=" https://jobvaati21.github.io/wifi_portal/" target="_blank">🔗 View Code</a><br>
+            <a href=" https://jobvaati21.github.io/wifi_portal/" target="_blank">🌐 Live Demo</a>
+        </div>
+
+        <!-- Example Project 2 -->
+        <div class="work-item">
+            <img src="pic/project1.png" alt="University website">
+            <h3>University Website</h3>
+            <p>A responsive university website using HTML, CSS, and JavaScript.</p>
+            <a href="https://mksu-simple-site.vercel.app/" target="_blank">🔗 View Code</a><br>
+            <a href="https://mksu-simple-site.vercel.app/" target="_blank">🌐 Live Demo</a>
+        </div>
+
+        <!-- Example Project 3 -->
+        <div class="work-item">
+            <img src="pic/project2.png" alt="University student portal Website">
+            <h3>University Student Portal</h3>
+            <p>A responsive website with a student portal, registration, and dashboard using HTML and CSS.</p>
+            <a href="https://jobvaati21.github.io/student-portal/" target="_blank">🔗 View Code</a><br>
+            <a href="https://jobvaati21.github.io/student-portal/" target="_blank">🌐 Live Demo</a>
+        </div>
+
+        
+
+        
+</div> 
+
+
+<!-- TESTIMONIALS SECTION -->
+<section class="testimonials" id="testimonials">
+    <h2>Testimonials</h2>
+    <p class="section-intro">What clients and colleagues say about my work</p>
+
+    <div class="testimonial-slider">
+
+        <!-- TESTIMONIAL 1 -->
+        <div class="testimonial-card active">
+            <div class="testimonial-avatar">
+                <img src="images/sarah.jpg" alt="Sarah M"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="avatar-fallback">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+            </div>
+
+            <p class="testimonial-text">
+                “Job delivered a clean, responsive website exactly as requested.
+                His attention to detail and professionalism is impressive.”
+            </p>
+
+            <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h4>Sarah M.</h4>
+            <span>Small Business Owner</span>
+        </div>
+
+        <!-- TESTIMONIAL 2 -->
+        <div class="testimonial-card">
+            <div class="testimonial-avatar">
+                <img src="images/brian.jpg" alt="Brian K"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="avatar-fallback">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+            </div>
+
+            <p class="testimonial-text">
+                “Very skilled in web development and system support.
+                Always reliable and ready to solve technical problems.”
+            </p>
+
+            <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+            </div>
+
+            <h4>Brian K.</h4>
+            <span>ICT Supervisor,</span>
+        </div>
+
+        <!-- TESTIMONIAL 3 -->
+        <div class="testimonial-card">
+            <div class="testimonial-avatar">
+                <img src="images/mercy.jpg" alt="Mercy W"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="avatar-fallback">
+                    <i class="fa-solid fa-user-graduate"></i>
+                </div>
+            </div>
+
+            <p class="testimonial-text">
+                “Excellent communication skills and strong ICT knowledge.
+                A great team player and fast learner.”
+            </p>
+
+            <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h4>Mercy W.</h4>
+            <span>Project Teammate</span>
+        </div>
+         <!-- TESTIMONIAL 3 -->
+        <div class="testimonial-card">
+            <div class="testimonial-avatar">
+                <img src="images/christopher.jpg" alt="Mercy W"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="avatar-fallback">
+                    <i class="fa-solid fa-user-graduate"></i>
+                </div>
+            </div>
+
+            <p class="testimonial-text">
+                “Job Vaati demonstrated excellent commitment and professionalism during his ICT industrial attachment. 
+                He showed strong technical skills in computer maintenance, software installation, basic networking, and web development. 
+                He was quick to learn, eager to take on new tasks, and consistently applied problem-solving skills when handling technical issues. 
+                Job worked well both independently and as part of a team, communicated effectively, and maintained a positive attitude throughout the attachment period. 
+                He is a reliable and dedicated ICT student with great potential for growth in the technology field.”
+            </p>
+
+            <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h4>Christopher N.</h4>
+            <span>ICT Supervisor, Infotronic Ltd, Nairobi</span>
+        </div>
+        <div class="testimonial-card">
+    <div class="testimonial-icon">
+        <i class="fa-solid fa-user-tie"></i>
+    </div>
+
+    <p>
+        “Job Vaati is a highly dedicated and skilled ICT Trainer with a strong ability to 
+        simplify complex technical concepts.
+        His hands-on teaching approach, patience,
+         and commitment to student success make him an exceptional mentor in
+        areas such as web development, programming, computer applications, and system fundamentals.”
+    </p>
+
+    <h4>— Senior ICT Trainer</h4>
+    <span>Department of Information & Communication Technology</span>
+</div>
+
+
+
+    </div>
+
+    <!-- Slider Controls -->
+    <div class="slider-controls">
+        <button id="prev">&#10094;</button>
+        <button id="next">&#10095;</button>
+    </div>
+</section>
+
+
+
+      <!-- HIRE ME OPTIONS -->
+<div id="hire-options" style="text-align:left; margin: 50px 0; padding-left:20px;">
+    <h2>Hire Me</h2>
+    <p>You can reach me directly via:</p>
+
+    <!-- Phone Button -->
+    <a href="tel:+254114532992" 
+       class="contact-btn" 
+       style="display:inline-block; margin:10px 0; padding:10px 20px; background:#28a745; color:#fff; text-decoration:none; border-radius:5px;">
+       📞 Call Me
+    </a>
+    <br>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/254114532992?text=Hi%20Job%2C%20I%20am%20interested%20in%20hiring%20you." 
+       target="_blank" 
+       class="contact-btn" 
+       style="display:inline-block; margin:10px 0; padding:10px 20px; background:#25D366; color:#fff; text-decoration:none; border-radius:5px;">
+       💬 WhatsApp Me
+    </a>
+    <br>
+
+    <!-- Facebook Button -->
+    <a href="https://facebook.com/YOUR_FACEBOOK_USERNAME" 
+       target="_blank"
+       class="contact-btn"
+       style="display:inline-block; margin:10px 0; padding:10px 20px; background:#1877F2; color:#fff; text-decoration:none; border-radius:5px;">
+       👍 Facebook
+    </a>
+    <br>
+
+    <!-- Twitter Button -->
+    <a href="https://twitter.com/YOUR_TWITTER_USERNAME" 
+       target="_blank"
+       class="contact-btn"
+       style="display:inline-block; margin:10px 0; padding:10px 20px; background:#1DA1F2; color:#fff; text-decoration:none; border-radius:5px;">
+       🐦 Twitter
+    </a>
+    <!-- Instagram Button -->
+<a href="https://www.instagram.com/Job Vaati" 
+   target="_blank"
+   class="contact-btn"
+   style="display:inline-block; margin:10px 0; padding:10px 20px; background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF,#515BD4); color:#fff; text-decoration:none; border-radius:5px;">
+   📸 Instagram
+</a>
+
+</div> 
+<!-- CONTACT INFORMATION SECTION -->
+<section class="contact-info" id="contact">
+    <!-- PROFILE IMAGE ABOVE CONTACT -->
+<div class="contact-profile">
+    <img src="images/job_vaati.jpg" alt="Job Vaati Profile Photo">
+    <h3>Contact Me</h3>
+</div>
+
+    <h2><i class="fa-solid fa-address-card"></i> Contact Information</h2>
+
+    <div class="contact-container">
+
+        <!-- Phone -->
+        <div class="contact-card phone">
+            <i class="fa-solid fa-phone"></i>
+            <h3>Phone</h3>
+            <a href="tel:+254 114532992" class="contact-btn phone-btn">
+                +254 0114532992
+            </a>
+             <a href="tel:+254 751248816" class="contact-btn phone-btn">
+                +254 751248816
+            </a>
+        </div>
+
+        <!-- Email -->
+        <div class="contact-card email">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email</h3>
+            <a href="mailto:jobvaati21@gmail.com" class="contact-btn email-btn">
+                jobvaati21@gmail.com
+            </a>
+        </div>
+
+        <!-- Location -->
+        <div class="contact-card location">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>Location</h3>
+            <a href="https://maps.google.com/?q=Machakos,Kenya" target="_blank" class="contact-btn location-btn">
+                Machakos, Kenya
+            </a>
+        </div>
+
+    </div>
+</section>
+<script>
+const testimonials = document.querySelectorAll(".testimonial-card");
+let index = 0;
+
+function showTestimonial() {
+    testimonials.forEach(t => t.style.display = "none");
+    testimonials[index].style.display = "block";
+    index = (index + 1) % testimonials.length;
+}
+
+showTestimonial();
+setInterval(showTestimonial, 4000);
+</script>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-info">
+      <h3>Developer: Job Vaati</h3>
+      <p>📞 +254 114532992</p>
+      <p>📞 +254 751248816</p>
+      <p>✉️ jobvaati21@gmail.com</p>
+      <div class="footer-social">
+        <a href="https://facebook.com/yourprofile" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/yourprofile" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://instagram.com/yourprofile" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>© 2026 JOB VAATI - ICT PORTFOLIO. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Font Awesome for social icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+
+</body>
+</html>
